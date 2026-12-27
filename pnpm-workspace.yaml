@@ -2,3 +2,7 @@ allowBuilds:
   "@tailwindcss/oxide": false
   sharp: false
   unrs-resolver: false
+
+overrides:
+  # Next 15 fige postcss 8.4.31, qui porte quatre avis de sécurité.
+  next>postcss: ^8.5.23
